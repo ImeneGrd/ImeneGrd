@@ -36,7 +36,7 @@ With a background in mathematics and computer science, I am particularly interes
 ### Implicit Surface Modeling
 Signed distance functions (SDFs), sphere tracing, erosion, and acceleration techniques.
 
-### Color Transfer through Optimal Transport
+### [Color Transfer through Optimal Transport](https://github.com/ImeneGrd/optimal-transport-color-transfer)
 Implementation and evaluation of four color transfer methods: Reinhard's method, 1D optimal transport, Sliced OT and palette-based optimal transport.
 
 ### Texture Synthesis and Classification
