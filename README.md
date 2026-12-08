@@ -39,7 +39,7 @@ Signed distance functions (SDFs), sphere tracing, erosion, and acceleration tech
 ### [Color Transfer through Optimal Transport](https://github.com/ImeneGrd/optimal-transport-color-transfer)
 Implementation and evaluation of four color transfer methods: Reinhard's method, 1D optimal transport, Sliced OT and palette-based optimal transport.
 
-### Texture Synthesis and Classification
+### [Texture Synthesis and Classification](https://github.com/ImeneGrd/texture-synthesis-classification)
 Implementation of the Efros-Leung texture synthesis algorithm and multidimensional K-Means clustering for texture classification.
 
 ## Currently working on
